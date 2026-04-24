@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelWondersHub | Unlock Your Ultimate Potential</title>
+    <!-- Importing mystical and clean fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base Styles & Dark Mystical Theme */
+        :root {
+            --gold: #facc15;
+            --gold-hover: #eab308;
+            --dark-bg: #09090b;
+            --card-bg: rgba(255, 255, 255, 0.05);
+            --text-main: #ffffff;
+            --text-muted: #94a3b8;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark-bg);
+            background-image: radial-gradient(circle at top center, #1f1b2e 0%, #09090b 100%);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Cinzel', serif;
+            font-weight: 700;
+        }
+
+        a { text-decoration: none; }
+
+        /* Hero Section */
+        .hero {
+            position: relative;
+            text-align: center;
+            padding: 120px 20px;
+            /* Replace the URL below with your generated AI Galaxy/Library image */
+            background: url('https://images.unsplash.com/photo-1534796636912-365f162d5937?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;
+            border-bottom: 2px solid rgba(250, 204, 21, 0.2);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(9, 9, 11, 0.75); /* Dark overlay for text readability */
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--gold);
+            margin-bottom: 15px;
+            text-shadow: 0 0 20px rgba(250, 204, 21, 0.4);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #e2e8f0;
+            margin-bottom: 40px;
+        }
+
+        .btn-magic {
+            background: linear-gradient(45deg, var(--gold), var(--gold-hover));
+            color: #000;
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 50px;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(250, 204, 21, 0.3);
+        }
+
+        .btn-magic:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(250, 204, 21, 0.5);
+        }
+
+        /* Magical Search Keys (Categories) */
+        .search-keys {
+            text-align: center;
+            padding: 50px 20px 20px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .key-btn {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--gold);
+            color: var(--gold);
+            padding: 12px 25px;
+            border-radius: 30px;
+            font-family: 'Cinzel', serif;
+            font-size: 1rem;
+            cursor: pointer;
+            backdrop-filter: blur(5px);
+            transition: all 0.3s ease;
+        }
+
+        .key-btn:hover {
+            background: var(--gold);
+            color: #000;
+            box-shadow: 0 0 15px var(--gold);
+        }
+
+        /* Product Grid */
+        .products {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px 80px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(250, 204, 21, 0.2);
+            border-radius: 15px;
+            padding: 30px 20px;
+            text-align: center;
+            transition: all 0.4s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            box-shadow: 0 10px 30px rgba(250, 204, 21, 0.15);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .product-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .product-card h3 {
+            font-size: 1.4rem;
+            margin: 10px 0;
+            color: var(--text-main);
+        }
+
+        .product-card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            margin-bottom: 25px;
+            min-height: 60px;
+        }
+
+        .buy-btn {
+            background: transparent;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .buy-btn:hover {
+            background: var(--gold);
+            color: #000;
+            box-shadow: 0 0 15px rgba(250, 204, 21, 0.4);
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .hero p { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Unlock Your Ultimate Potential</h1>
+            <p>Discover exclusive digital tools designed to transform your mindset, elevate your e-commerce journey, and bring magic into your daily life.</p>
+            <a href="#products" class="btn-magic">✨ Reveal The Magic</a>
+        </div>
+    </header>
+
+    <!-- Magical Search Keys -->
+    <section class="search-keys">
+        <button class="key-btn">🔮 Mind & Soul Mastery</button>
+        <button class="key-btn">💼 Wealth & E-Commerce</button>
+        <button class="key-btn">✨ Mystical Living</button>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        
+        <!-- Product 1 -->
+        <div class="product-card">
+            <div class="product-icon">💼</div>
+            <h3>E-commerce Launch Strategy</h3>
+            <p>The ultimate step-by-step blueprint to scale your digital business and attract massive sales.</p>
+            <a href="https://pixelwondershub.etsy.com" target="_blank" class="buy-btn">Unlock Strategy</a>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+            <div class="product-icon">🌌</div>
+            <h3>Quantum Self Mastery</h3>
+            <p>Reprogram your reality and achieve the highest level of self-awareness and inner peace.</p>
+            <a href="https://pixelwondershub.etsy.com" target="_blank" class="buy-btn">Master Yourself</a>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+            <div class="product-icon">🧘‍♂️</div>
+            <h3>Personal Development Guide</h3>
+            <p>Master your productivity, stress management, self-confidence, and deep meditation practices.</p>
+            <a href="https://pixelwondershub.etsy.com" target="_blank" class="buy-btn">Transform Now</a>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+            <div class="product-icon">🌟</div>
+            <h3>The Golden Seven Years</h3>
+            <p>A guided journey through your life's most crucial cycle of growth, healing, and prosperity.</p>
+            <a href="https://pixelwondershub.etsy.com" target="_blank" class="buy-btn">Start Journey</a>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card">
+            <div class="product-icon">📖</div>
+            <h3>66 Spells of the Blessed Life</h3>
+            <p>Powerful daily affirmations and mystical practices designed to attract abundant blessings.</p>
+            <a href="https://pixelwondershub.etsy.com" target="_blank" class="buy-btn">Claim Blessings</a>
+        </div>
+
+    </section>
+
+</body>
+</html>
